@@ -1,30 +1,26 @@
+# Personal Data collector
 
-
-# Expense_1 = int(input("Enter fule Expense"))
-# Expense_2 = int(input("Enter Medicines Expense"))
-# Expense_3 = int(input("Enter Food Expense"))
-# Expense_4 = int(input("Enter Enjoyment Expense"))
-# Daily_Expense = Expense_1+Expense_2+Expense_3+Expense_4
-# Monthly_Expense = Daily_Expense*30
-# yearly_Expense = Daily_Expense*365
-# print("Daily Expense :",Daily_Expense) 
-# print("Monthly Expense :",Monthly_Expense )
-# print("yearly Expense :",yearly_Expense)
- 
-# num_1 = int(input("enter first number"))
-# num_2 = int(input("enter second number"))
-# total = num_1+num_2
-# print("Total:",total)
-# a = 90
-# b = 45
-# age = 25
-# print(age>18) and (age<60)
-# print(age>18) or (age<60)
-
-# P = (int(input("Enter principal amount")))
-# R = (int(input("Enter rate of interest")))
-# T = (int(input("Enter time period interest")))
-# SI = (P*R*T)/100
-# A = SI+P
-# print("simple interest:",SI)
-# print("Total amount payable:",A)
+Current_year = int(input("Enter current year: ")) 
+D_1 = input("Enter your name: ")
+print(type(D_1))
+print(id(D_1))
+D_2 = int(input("Enter your born year: "))
+age = Current_year-D_2
+print("Your current age will be: ",age)
+print(type(D_2))
+print(id(D_2))
+D_3 = float(input("Enter your height: "))
+print(type(D_3))
+print(id(D_3))
+D_4 = float(input("Enter your weight: "))
+print(type(D_4))
+print(id(D_4))
+D_5 = input("Enter your gender: ")
+print(type(D_5))
+print(id(D_5))
+D_6 = input("Enter your nationality: ")
+print(type(D_6))
+print(id(D_6))
+D_7 = int(input("Enter contact number: "))
+print(type(D_7))
+print(id(D_7))
